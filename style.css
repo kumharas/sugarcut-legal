@@ -1,0 +1,100 @@
+:root {
+  --tangerine: #F59A3E;
+  --tangerine-dark: #E0822C;
+  --chocolate: #3B2314;
+  --cream: #FFF8F0;
+  --card: #FFFFFF;
+  --muted: #7A6556;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--chocolate);
+  font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+header {
+  background: var(--tangerine);
+  padding: 28px 16px 32px;
+}
+
+header .inner, main, footer {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+header a.brand {
+  color: var(--chocolate);
+  font-weight: 800;
+  text-decoration: none;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+}
+
+header h1 {
+  color: #FFFFFF;
+  font-size: clamp(30px, 7vw, 42px);
+  line-height: 1.15;
+  margin: 10px 0 4px;
+  font-weight: 900;
+}
+
+header p {
+  margin: 0;
+  font-weight: 600;
+}
+
+main {
+  padding: 24px 16px 8px;
+}
+
+section {
+  background: var(--card);
+  border-radius: 22px;
+  padding: 20px 22px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 10px rgba(59, 35, 20, 0.06);
+}
+
+h2 {
+  font-size: 20px;
+  line-height: 1.3;
+  margin: 0 0 8px;
+  font-weight: 800;
+}
+
+p, ul { margin: 0 0 10px; }
+p:last-child, ul:last-child { margin-bottom: 0; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+
+a { color: var(--chocolate); font-weight: 700; text-decoration-color: var(--tangerine); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { color: var(--tangerine-dark); }
+
+.links { list-style: none; padding: 0; margin: 0; }
+.links li { margin: 0; }
+.links a {
+  display: block;
+  background: var(--card);
+  border-radius: 22px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  text-decoration: none;
+  font-size: 19px;
+  box-shadow: 0 2px 10px rgba(59, 35, 20, 0.06);
+}
+.links a span { display: block; font-weight: 500; font-size: 15px; color: var(--muted); }
+
+footer {
+  padding: 8px 16px 40px;
+  color: var(--muted);
+  font-size: 14px;
+}
+footer a { font-weight: 600; }
